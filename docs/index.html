@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrendForge - AI Trend Copier</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #12131c; color: #e8e9f0;
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+}
+.card {
+  max-width: 640px; background: #1c1e2b; border: 1px solid #333648;
+  border-radius: 20px; padding: 48px 40px; text-align: center;
+}
+h1 { font-size: 44px; letter-spacing: -1px; margin-bottom: 6px; }
+h1 span { color: #8b7ff2; }
+.tag { color: #8b7ff2; font-size: 18px; font-weight: 600; margin-bottom: 24px; }
+p { color: #c3c6d5; line-height: 1.6; margin-bottom: 16px; font-size: 15px; }
+.steps {
+  text-align: left; background: #12131c; border-radius: 12px;
+  padding: 24px; margin: 24px 0; border: 1px solid #333648;
+}
+.steps b { color: #e8e9f0; }
+.steps div { padding: 8px 0; color: #c3c6d5; font-size: 14px; }
+.note {
+  font-size: 13px; color: #7a7f95; background: #2a2745;
+  border-radius: 10px; padding: 14px; margin-top: 8px; line-height: 1.5;
+}
+.badges { margin: 20px 0; }
+.badge {
+  display: inline-block; background: #252838; border-radius: 999px;
+  padding: 5px 14px; margin: 3px; font-size: 12px; color: #b8bce0;
+}
+a { color: #8b7ff2; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Trend<span>Forge</span></h1>
+  <div class="tag">AI Trend Copier</div>
+  <div class="badges">
+    <span class="badge">TikTok</span><span class="badge">Instagram</span>
+    <span class="badge">YouTube Shorts</span><span class="badge">Twitter/X</span>
+    <span class="badge">Google Trends</span><span class="badge">195 Countries</span>
+  </div>
+  <p>This hackathon project uses a <b>pure Java backend</b> that runs on your
+  machine (per the competition rules, all processing happens in Java) - so the
+  full app runs locally, not on this static page.</p>
+  <div class="steps">
+    <div><b>1.</b> Get the source: the submission zip or the <a href="https://github.com/rafaeldevananda112/trendforge">GitHub repo</a></div>
+    <div><b>2.</b> Install a JDK (Java 16 or newer)</div>
+    <div><b>3.</b> Double-click <b>run.bat</b> - it compiles, starts the server,
+    and opens <b>http://localhost:8080</b> automatically</div>
+  </div>
+  <p>Watch the video demo for a full walkthrough of every feature.</p>
+  <div class="note">Why not hosted? The rules require all program logic in
+  Java. Free static hosts (like Vercel) cannot run a Java server, so the
+  official demo is the local run plus the video - this page is the landing
+  point with instructions.</div>
+</div>
+</body>
+</html>
